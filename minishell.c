@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/14 20:15:11 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/07/03 15:49:05 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/07/30 16:54:14 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,7 @@ int	main(int ac, char **av, char **env)
 	while (1)
 	{
 		g_in_readline = 1;
-		line = readline("\001\033[1;32m\002mohammed ali $ \001\033[0m\002");
+		line = readline("\001\033[1;32m\002minishell>>\001\033[0m\002");
 		g_in_readline = 0;
 		if (!handle_eof(line))
 			break ;
